@@ -6,3 +6,9 @@ Nice-to-have "standard" features for Chess Engines:
 Other projects worth a look:
 
 - [Shane's Chess Information Database (SCID)](http://scid.sourceforge.net/)
+
+# Implementation Notes
+
+## Universal Chess Interface
+
+Plan: Just model the engine and the UI interfaces as you see fit for now and develop adapters later.
