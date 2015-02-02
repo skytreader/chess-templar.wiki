@@ -9,6 +9,10 @@ Other projects worth a look:
 
 - [Shane's Chess Information Database (SCID)](http://scid.sourceforge.net/)
 
+Actual algorithmic resources:
+
+- [Chess Programming Wiki](https://chessprogramming.wikispaces.com/)
+
 # Implementation Notes
 
 ## Universal Chess Interface
