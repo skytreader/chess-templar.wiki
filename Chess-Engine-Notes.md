@@ -12,6 +12,8 @@ Other projects worth a look:
 Actual algorithmic resources:
 
 - [Chess Programming Wiki](https://chessprogramming.wikispaces.com/)
+- [Computer Chess Programming Theory](http://www.frayn.net/beowulf/theory.html)
+- [From GameDev.net](http://www.gamedev.net/page/resources/_/technical/artificial-intelligence/chess-programming-part-i-getting-started-r1014)
 
 # Implementation Notes
 
